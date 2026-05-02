@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Skincare Navy · with BGM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at 20% 30%, #0A1928 0%, #04202F 100%);
+            padding: 32px 20px;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+
+        /* Music Control Button */
+        .music-control {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #0A2F42;
+            border: 2px solid #3A7B9E;
+            border-radius: 50%;
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            transition: 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .music-control:hover {
+            transform: scale(1.05);
+            border-color: #FFC857;
+        }
+        .music-control:active {
+            transform: scale(0.95);
+        }
+        .music-icon {
+            font-size: 26px;
+            color: #FFDEA5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(10, 30, 48, 0.55);
+            backdrop-filter: blur(14px);
+            border-radius: 48px;
+            border: 1px solid #2C607F;
+            padding: 28px 24px;
+        }
+
+        .judul {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #fff, #8ECAE6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 20px;
+        }
+
+        /* PAGI: layout 2x2 */
+        .pagi-box {
+            background: #0A2F42;
+            border-radius: 32px;
+            padding: 20px;
+            margin-bottom: 40px;
+        }
+
+        .pagi-title {
+            font-weight: 700;
+            color: #FFDEA5;
+            font-size: 1.2rem;
+            margin-bottom: 18px;
+        }
+
+        .grid-2x2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .pagi-card {
+            background: #0F3F58;
+            border-radius: 28px;
+            padding: 18px 12px;
+            text-align: center;
+        }
+
+        .pagi-label {
+            font-weight: 700;
+            color: #F2C94C;
+            font-size: 1rem;
+        }
+
+        .pagi-brand {
+            font-size: 0.85rem;
+            color: white;
+            margin-top: 8px;
+        }
+
+        /* MALAM kotak panjang */
+        .malam-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #FFDEA5;
+            margin: 20px 0 20px;
+        }
+
+        .kotak-panjang {
+            background: #0A2C3F;
+            border: 2px solid #3A7B9E;
+            border-radius: 32px;
+            padding: 20px 24px;
+            margin-bottom: 28px;
+        }
+
+        .hari {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #FFDEA5;
+            margin-bottom: 14px;
+            border-bottom: 1px dashed #2F789B;
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        .daftar-skincare {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .daftar-skincare li {
+            color: #E6F4FF;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .daftar-skincare li strong {
+            color: #F2C94C;
+            font-weight: 600;
+            min-width: 110px;
+        }
+
+        .small-note {
+            font-size: 0.7rem;
+            color: #9DC6E5;
+            margin-top: 12px;
+            font-style: italic;
+        }
+
+        .footer-note {
+            background: #0A2F40;
+            border-radius: 28px;
+            padding: 14px 20px;
+            margin-top: 32px;
+            border-left: 5px solid #FFC857;
+            color: #CBE5FE;
+        }
+
+        .credit {
+            text-align: center;
+            margin-top: 24px;
+            font-size: 0.7rem;
+            color: #7EAAC9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="judul">🪞 JADWAL SKINCARE</div>
+
+    <!-- PAGI 2x2 -->
+    <div class="pagi-box">
+        <div class="pagi-title">☀️ ROUTINE PAGI</div>
+        <div class="grid-2x2">
+            <div class="pagi-card"><div class="pagi-label">CLEANSER</div><div class="pagi-brand">WARDAH</div></div>
+            <div class="pagi-card"><div class="pagi-label">SERUM</div><div class="pagi-brand">SOMETHINIC Niacinamide</div></div>
+            <div class="pagi-card"><div class="pagi-label">MOISTURIZER</div><div class="pagi-brand">THE ORIGINOTE</div></div>
+            <div class="pagi-card"><div class="pagi-label">🌞 SUNSCREEN</div><div class="pagi-brand">WARDAH UV Shield SPF50</div></div>
+        </div>
+    </div>
+
+    <!-- MALAM -->
+    <div class="malam-title">🌙 ROUTINE MALAM</div>
+
+    <div class="kotak-panjang"><div class="hari">🌑 SENIN MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Retinol</strong> Somethinic 1%</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ anti aging, halusin pori</div></div>
+    <div class="kotak-panjang"><div class="hari">🌑 SELASA MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Serum</strong> Somethinic Niacinamide</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ recovery kulit sehat</div></div>
+    <div class="kotak-panjang"><div class="hari">🌑 RABU MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Toner BHA</strong> Avoskin</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ no retinol, bersihin komedo</div></div>
+    <div class="kotak-panjang"><div class="hari">🌑 KAMIS MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Serum</strong> Somethinic Niacinamide</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ perbaiki skin barrier</div></div>
+    <div class="kotak-panjang"><div class="hari">🌑 JUMAT MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Retinol</strong> Somethinic 1%</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ glowing intens</div></div>
+    <div class="kotak-panjang"><div class="hari">🌑 SABTU MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Serum</strong> Somethinic Niacinamide</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ menenangkan kulit</div></div>
+    <div class="kotak-panjang"><div class="hari">🌑 MINGGU MALAM</div><ul class="daftar-skincare"><li><strong>Cleanser</strong> Wardah</li><li><strong>Toner BHA</strong> Avoskin</li><li><strong>Moisturizer</strong> The Originote</li></ul><div class="small-note">※ deep cleansing, no retinol</div></div>
+
+    <div class="footer-note">
+        🌿 <strong>SUNSCREEN PAGI (WAJIB!)</strong> — Wardah UV Shield SPF50
+    </div>
+    <div class="credit">
+        😛 by ganendra ganteng untuk<span style="color:#FFC857;"> madut 😎</span>
+    </div>
+</div>
+
+<!-- Music Control -->
+<div class="music-control" id="musicToggle">
+    <span class="music-icon" id="musicIcon">🔇</span>
+</div>
+<audio id="bgMusic" src="https://files.catbox.moe/knxg6f.mp3" loop preload="auto"></audio>
+
+<script>
+    const audio = document.getElementById('bgMusic');
+    const toggleBtn = document.getElementById('musicToggle');
+    const icon = document.getElementById('musicIcon');
+
+    let isPlaying = false;
+
+    // Coba autoplay, kalau diblokir browser, nanti tombol tetap bisa di klik
+    const playPromise = audio.play();
+    if (playPromise !== undefined) {
+        playPromise.then(() => {
+            isPlaying = true;
+            icon.innerText = '🎵';
+        }).catch(() => {
+            isPlaying = false;
+            icon.innerText = '🔇';
+        });
+    }
+
+    toggleBtn.addEventListener('click', () => {
+        if (isPlaying) {
+            audio.pause();
+            isPlaying = false;
+            icon.innerText = '🔇';
+        } else {
+            audio.play().then(() => {
+                isPlaying = true;
+                icon.innerText = '🎵';
+            }).catch(() => {
+                icon.innerText = '⚠️';
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
